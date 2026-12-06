@@ -129,6 +129,7 @@ GameObject:
   m_Component:
   - component: {fileID: 335382262}
   - component: {fileID: 335382261}
+  - component: {fileID: 335382263}
   m_Layer: 0
   m_Name: Game_Manager
   m_TagString: Untagged
@@ -248,6 +249,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &335382263
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 335382260}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c6b26c0f21912e43a90b04b6114627a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
 --- !u!1 &650332872
 GameObject:
   m_ObjectHideFlags: 0
@@ -371,37 +384,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1266535776
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1266535777}
-  m_Layer: 0
-  m_Name: Spawner
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1266535777
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1266535776}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.05943, y: -0.21883, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1368373174
 GameObject:
   m_ObjectHideFlags: 0
@@ -411,6 +393,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1368373175}
+  - component: {fileID: 1368373176}
   m_Layer: 0
   m_Name: Spawner
   m_TagString: Untagged
@@ -433,6 +416,29 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1368373176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1368373174}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f57e72e523381904d85a797be3bf30d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PokeSpawner
+--- !u!114 &1579672507 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: -3150500755904555029, guid: e4e7454044631884fa791b9c3784c21a, type: 3}
+  m_PrefabInstance: {fileID: 5179302522614688010}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e61f8aaffa419694d92df17606e47a83, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerPawn
 --- !u!1001 &621909903530831232
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -498,6 +504,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -7654718915922518584, guid: 0820850ce72fa1a47ba04fb0594d31f2, type: 3}
+      propertyPath: pawn
+      value: 
+      objectReference: {fileID: 1579672507}
+    - target: {fileID: -7654718915922518584, guid: 0820850ce72fa1a47ba04fb0594d31f2, type: 3}
+      propertyPath: moveLeftKey
+      value: 97
+      objectReference: {fileID: 0}
+    - target: {fileID: -7654718915922518584, guid: 0820850ce72fa1a47ba04fb0594d31f2, type: 3}
+      propertyPath: moveRightKey
+      value: 100
+      objectReference: {fileID: 0}
     - target: {fileID: 1090307997624942404, guid: 0820850ce72fa1a47ba04fb0594d31f2, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.05943
@@ -612,6 +630,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -3150500755904555029, guid: e4e7454044631884fa791b9c3784c21a, type: 3}
+      propertyPath: moveSpeed
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2092677939547536068, guid: e4e7454044631884fa791b9c3784c21a, type: 3}
       propertyPath: m_Name
       value: Player_Pawn
@@ -658,6 +680,8 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -670,7 +694,6 @@ SceneRoots:
   - {fileID: 5179302522614688010}
   - {fileID: 2471866737088766104}
   - {fileID: 335382262}
-  - {fileID: 1266535777}
   - {fileID: 621909903530831232}
   - {fileID: 4763784615141938044}
   - {fileID: 650332873}

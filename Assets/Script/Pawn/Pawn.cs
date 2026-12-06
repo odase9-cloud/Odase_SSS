@@ -1,16 +1,18 @@
 using UnityEngine;
 
-public class Pawn : MonoBehaviour
+public abstract class Pawn : MonoBehaviour
 {
+    public float moveSpeed;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public virtual void Start()
     {
-        
+      
     }
+    
 
     // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    public abstract void Update();
+
+    public abstract void Move(Vector3 direction);
 }

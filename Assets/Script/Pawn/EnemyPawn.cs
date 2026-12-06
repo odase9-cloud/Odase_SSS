@@ -2,15 +2,18 @@ using UnityEngine;
 
 public class EnemyPawn : Pawn
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public override void Move(Vector3 direction)
     {
         
     }
 
-    // Update is called once per frame
-    void Update()
+    public override void Start()
     {
-        
+       
+    }
+
+    public override void Update()
+    {
+       
     }
 }

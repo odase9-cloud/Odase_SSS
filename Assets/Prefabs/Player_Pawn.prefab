@@ -11,7 +11,17 @@ GameObject:
   - component: {fileID: 7134998976753732951}
   - component: {fileID: 8221229013743478886}
   - component: {fileID: 7172885334323436934}
-  - component: {fileID: -6128633572227892277}
+  - component: {fileID: -3150500755904555029}
+  - component: {fileID: -2167989450244473002}
+  - component: {fileID: -5852745051279378196}
+  - component: {fileID: 1356782551900210140}
+  - component: {fileID: 7824922641428381952}
+  - component: {fileID: -4869581450934910872}
+  - component: {fileID: -1488213569521750324}
+  - component: {fileID: 8971721968364942010}
+  - component: {fileID: 1248902487445884511}
+  - component: {fileID: -6634312611312517862}
+  - component: {fileID: -2799364443142934744}
   m_Layer: 0
   m_Name: Player_Pawn
   m_TagString: Untagged
@@ -139,11 +149,139 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.78, y: 0.85}
   m_EdgeRadius: 0
---- !u!81 &-6128633572227892277
-AudioListener:
+--- !u!114 &-3150500755904555029
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2092677939547536068}
   m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e61f8aaffa419694d92df17606e47a83, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerPawn
+  moveSpeed: 1
+--- !u!114 &-2167989450244473002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2092677939547536068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83039fa9a02a6f241bb94f2b4f26b837, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeathDestroy
+--- !u!114 &-5852745051279378196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2092677939547536068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06ab9ebb28c8dea48bd4efc067ca81f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BitterBlade
+--- !u!114 &1356782551900210140
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2092677939547536068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c47deae9b3d10b740a4afc3148327fc8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SwordsDance
+--- !u!114 &7824922641428381952
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2092677939547536068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6344ac3ecbafa4e925bb8071bf1441, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Poltergeist
+--- !u!114 &-4869581450934910872
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2092677939547536068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2721efd2bd289c49936cac2572c8e24, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WilloWisp
+--- !u!114 &-1488213569521750324
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2092677939547536068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bcfca008a725344598613b63540ea9e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PoisonJab
+--- !u!114 &8971721968364942010
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2092677939547536068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6a23cb8ac6ede346969180aa5e6ded4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::IronDefense
+--- !u!114 &1248902487445884511
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2092677939547536068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3b6bc0964710a3488de343e52ec2b82, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ThroatChop
+--- !u!114 &-6634312611312517862
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2092677939547536068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 325efdc7e340ffc4fa7f0ead6ef7168c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Endure
+--- !u!114 &-2799364443142934744
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2092677939547536068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70f10ecc055a80940ae8f387abff62db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health
+  currentHealth: 100
+  maxHealth: 100
+  healthImage: {fileID: 0}

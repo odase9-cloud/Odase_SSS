@@ -1,16 +1,18 @@
 using UnityEngine;
 
-public class Controller : MonoBehaviour
+public abstract class Controller : MonoBehaviour
 {
+    public Pawn pawn;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public virtual void Start()
     {
-        
+
     }
 
     // Update is called once per frame
-    void Update()
+    public virtual void Update()
     {
-        
+        MakeDecisions();
     }
+    public abstract void MakeDecisions();
 }
