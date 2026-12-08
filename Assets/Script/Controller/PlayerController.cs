@@ -16,6 +16,16 @@ public class PlayerController : Controller
         {
             pawn.Move(-pawn.transform.up);
         }
+        if (Input.GetKey(moveLeftKey))
+        {
+
+            pawn.Move(pawn.transform.right);
+        }
+        if (Input.GetKey(moveRightKey))
+        {
+
+            pawn.Move(-pawn.transform.right);
+        }
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created

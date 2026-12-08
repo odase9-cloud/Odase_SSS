@@ -44,7 +44,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 596b4f51598808b4abb8f87358733783, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  pawn: {fileID: 0}
+  pawn: {fileID: -3150500755904555029, guid: e4e7454044631884fa791b9c3784c21a, type: 3}
   moveForwardKey: 119
   moveBackwardKey: 115
   moveLeftKey: 0

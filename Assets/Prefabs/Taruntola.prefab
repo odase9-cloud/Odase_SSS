@@ -11,10 +11,11 @@ GameObject:
   - component: {fileID: 581147322514820708}
   - component: {fileID: 3459604391707769402}
   - component: {fileID: -6718743810774343741}
-  - component: {fileID: -8336267599691821583}
   - component: {fileID: 2839366333437758482}
   - component: {fileID: -5833275523851616897}
   - component: {fileID: -1910413575461721896}
+  - component: {fileID: -3458683265534797635}
+  - component: {fileID: -5237873916269923298}
   m_Layer: 0
   m_Name: Taruntola
   m_TagString: Untagged
@@ -30,13 +31,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3725990559253984514}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
   m_LocalPosition: {x: 1.52, y: -1.51, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
 --- !u!212 &3459604391707769402
 SpriteRenderer:
   serializedVersion: 2
@@ -142,33 +143,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.48, y: 0.56}
   m_EdgeRadius: 0
---- !u!50 &-8336267599691821583
-Rigidbody2D:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3725990559253984514}
-  m_BodyType: 0
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_GravityScale: 0
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 0
-  m_Constraints: 0
 --- !u!114 &2839366333437758482
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -181,7 +155,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 952f0e1a44788264b9bb8d74676b26ab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyPawn
-  moveSpeed: 0
+  moveSpeed: 1
 --- !u!114 &-5833275523851616897
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -206,6 +180,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 70f10ecc055a80940ae8f387abff62db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  currentHealth: 2
-  maxHealth: 2
+  currentHealth: 4
+  maxHealth: 4
   healthImage: {fileID: 0}
+--- !u!114 &-3458683265534797635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3725990559253984514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28f8a3bfdc31d8b4cbd27a02590f033a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PokeController
+  pawn: {fileID: 2839366333437758482}
+  target: {fileID: 7134998976753732951, guid: e4e7454044631884fa791b9c3784c21a, type: 3}
+--- !u!114 &-5237873916269923298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3725990559253984514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c74affe707544e54c90ed0408f9884f6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Enemy
+  damageAmount: 1
