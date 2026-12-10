@@ -261,6 +261,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3c6b26c0f21912e43a90b04b6114627a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  playerController: {fileID: -7654718915922518584, guid: 0820850ce72fa1a47ba04fb0594d31f2, type: 3}
 --- !u!1 &650332872
 GameObject:
   m_ObjectHideFlags: 0
@@ -303,7 +304,6 @@ GameObject:
   - component: {fileID: 1071886653}
   - component: {fileID: 1071886652}
   - component: {fileID: 1071886651}
-  - component: {fileID: 1071886654}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -385,26 +385,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1071886654
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1071886650}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6a160d838ff8b4b4693ac20007e008c7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_AssetsPPU: 256
-  m_RefResolutionX: 19500
-  m_RefResolutionY: 13000
-  m_UpscaleRT: 1
-  m_PixelSnapping: 1
-  m_CropFrameX: 1
-  m_CropFrameY: 1
-  m_StretchFill: 0
 --- !u!114 &1230459177 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3610372127489911867, guid: e4e7454044631884fa791b9c3784c21a, type: 3}
@@ -460,6 +440,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f57e72e523381904d85a797be3bf30d2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PokeSpawner
+  asteroidPrefab: {fileID: 0}
 --- !u!114 &1579672507 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: -3150500755904555029, guid: e4e7454044631884fa791b9c3784c21a, type: 3}
@@ -553,9 +534,17 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -2799364443142934744, guid: e4e7454044631884fa791b9c3784c21a, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -2799364443142934744, guid: e4e7454044631884fa791b9c3784c21a, type: 3}
       propertyPath: healthImage
       value: 
       objectReference: {fileID: 1230459177}
+    - target: {fileID: 312688585023353222, guid: e4e7454044631884fa791b9c3784c21a, type: 3}
+      propertyPath: m_Name
+      value: Blade_Spawn
+      objectReference: {fileID: 0}
     - target: {fileID: 2092677939547536068, guid: e4e7454044631884fa791b9c3784c21a, type: 3}
       propertyPath: m_Name
       value: Player_Pawn

@@ -1,5 +1,36 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &312688585023353222
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8444566962413443816}
+  m_Layer: 0
+  m_Name: Blade_Spawn
+  m_TagString: Untagged
+  m_Icon: {fileID: -5938655980376293919, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8444566962413443816
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 312688585023353222}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: 0}
+  m_LocalPosition: {x: -0.479, y: -0.020805001, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7134998976753732951}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1068314057119057995
 GameObject:
   m_ObjectHideFlags: 0
@@ -141,12 +172,21 @@ Transform:
   m_GameObject: {fileID: 2092677939547536068}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: 0.022652857, y: -1.25, z: 0}
+  m_LocalPosition: {x: 0.022652857, y: -1.15, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 8753516485317172681}
   - {fileID: 6217554515184915078}
+  - {fileID: 8444566962413443816}
+  - {fileID: 7681627314435556076}
+  - {fileID: 3115357615918602483}
+  - {fileID: 2748060581556790819}
+  - {fileID: 6919862400274486921}
+  - {fileID: 8139197821126413097}
+  - {fileID: 6989740285959650967}
+  - {fileID: 2008267511129432387}
+  - {fileID: 6192809506633252203}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
 --- !u!212 &8221229013743478886
@@ -291,6 +331,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 06ab9ebb28c8dea48bd4efc067ca81f3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BitterBlade
+  BladePrefab: {fileID: 5345553119990381410, guid: 44096a6722df4974d9294a5ff0fb8462, type: 3}
+  bladeSpawnPoint: {fileID: 8444566962413443816}
+  audioSource: {fileID: 0}
+  attackDelay: 1
 --- !u!114 &1356782551900210140
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -315,6 +359,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a6344ac3ecbafa4e925bb8071bf1441, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Poltergeist
+  TeaPrefab: {fileID: 1711713349698249527, guid: 7e4a8ed09c0e608458e6872faeb7b743, type: 3}
+  teaSpawnPoints:
+  - {fileID: 2748060581556790819}
+  - {fileID: 6919862400274486921}
+  - {fileID: 8139197821126413097}
+  - {fileID: 6989740285959650967}
+  - {fileID: 2008267511129432387}
+  - {fileID: 6192809506633252203}
+  audioSource: {fileID: 0}
+  attackDelay: 5
 --- !u!114 &-4869581450934910872
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -339,6 +393,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1bcfca008a725344598613b63540ea9e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PoisonJab
+  BladePrefab: {fileID: 4147019575960152261, guid: 29a6aa909ee5d7f49b4468e52cd09269, type: 3}
+  bladeSpawnPoint: {fileID: 3115357615918602483}
+  audioSource: {fileID: 0}
+  attackDelay: 0
 --- !u!114 &8971721968364942010
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -363,6 +421,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d3b6bc0964710a3488de343e52ec2b82, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ThroatChop
+  BladePrefab: {fileID: 979091730819527722, guid: f9a7b452af30c1b47a8925935e24ec83, type: 3}
+  bladeSpawnPoint: {fileID: 7681627314435556076}
+  audioSource: {fileID: 0}
+  attackDelay: 0
 --- !u!114 &-6634312611312517862
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -417,6 +479,37 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!1 &2232338803507604174
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7681627314435556076}
+  m_Layer: 0
+  m_Name: Throat_Spawn
+  m_TagString: Untagged
+  m_Icon: {fileID: -5938655980376293919, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7681627314435556076
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2232338803507604174}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.13052624, y: 0.9914449, z: -0, w: 0}
+  m_LocalPosition: {x: -0.479, y: 0.149, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7134998976753732951}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: -15}
 --- !u!1 &2474554286173743078
 GameObject:
   m_ObjectHideFlags: 0
@@ -508,6 +601,161 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &3882898244298849800
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2748060581556790819}
+  m_Layer: 0
+  m_Name: TeaSpawn
+  m_TagString: Untagged
+  m_Icon: {fileID: -5938655980376293919, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2748060581556790819
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3882898244298849800}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.7071068, y: 0.7071068, z: -0, w: 0}
+  m_LocalPosition: {x: -0.899, y: -0.020805001, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7134998976753732951}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: -90}
+--- !u!1 &5002065999223311684
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6989740285959650967}
+  m_Layer: 0
+  m_Name: TeaSpawn (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: -5938655980376293919, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6989740285959650967
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5002065999223311684}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.7071068, y: 0.7071068, z: 0, w: 0}
+  m_LocalPosition: {x: 0.899, y: -0.020805001, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7134998976753732951}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 90}
+--- !u!1 &5971861973034667559
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2008267511129432387}
+  m_Layer: 0
+  m_Name: TeaSpawn (4)
+  m_TagString: Untagged
+  m_Icon: {fileID: -5938655980376293919, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2008267511129432387
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5971861973034667559}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.3826835, y: -0.92387956, z: 0, w: -0}
+  m_LocalPosition: {x: 0.899, y: 0.48, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7134998976753732951}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: -315}
+--- !u!1 &7606113670410196565
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6919862400274486921}
+  m_Layer: 0
+  m_Name: TeaSpawn (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: -5938655980376293919, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6919862400274486921
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7606113670410196565}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.38268343, y: 0.92387956, z: -0, w: 0}
+  m_LocalPosition: {x: -0.899, y: 0.48, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7134998976753732951}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: -45}
+--- !u!1 &7954835283514982230
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6192809506633252203}
+  m_Layer: 0
+  m_Name: TeaSpawn (5)
+  m_TagString: Untagged
+  m_Icon: {fileID: -5938655980376293919, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6192809506633252203
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7954835283514982230}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.3826836, y: -0.92387944, z: 0, w: 0}
+  m_LocalPosition: {x: 0.899, y: -0.48, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7134998976753732951}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 315}
 --- !u!1 &8124899882585021943
 GameObject:
   m_ObjectHideFlags: 0
@@ -583,3 +831,65 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &8151391651824791429
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3115357615918602483}
+  m_Layer: 0
+  m_Name: Poison_Spawn
+  m_TagString: Untagged
+  m_Icon: {fileID: -5938655980376293919, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3115357615918602483
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8151391651824791429}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: 0}
+  m_LocalPosition: {x: -0.479, y: -0.194, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7134998976753732951}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8366953572514413610
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8139197821126413097}
+  m_Layer: 0
+  m_Name: TeaSpawn (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: -5938655980376293919, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8139197821126413097
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8366953572514413610}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.38268343, y: 0.92387956, z: 0, w: 0}
+  m_LocalPosition: {x: -0.899, y: -0.48, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7134998976753732951}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 45}
