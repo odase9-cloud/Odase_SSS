@@ -2,15 +2,30 @@ using UnityEngine;
 
 public class Sword_BB : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public float lifetime;
+    public float damageAmount;
+
     void Start()
     {
-        
+        Destroy(gameObject, lifetime);
     }
 
-    // Update is called once per frame
-    void Update()
+    private void OnTriggerEnter2D(Collider2D collision)
     {
-        
+        Health health = collision.GetComponent<Health>();
+
+        if (health != null)
+        {
+            health.TakeDamage(damageAmount);
+            Destroy(gameObject);
+            return;
+        }
+        Death death = collision.GetComponent<Death>();
+
+        if (death != null)
+        {
+            death.Die();
+            Destroy(gameObject);
+        }
     }
 }
