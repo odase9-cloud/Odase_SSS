@@ -26,7 +26,7 @@ public class Tea : MonoBehaviour
         if (health != null)
         {
             health.TakeDamage(damageAmount);
-            Destroy(gameObject);
+           
             return;
         }
         Death death = collision.GetComponent<Death>();
@@ -34,7 +34,27 @@ public class Tea : MonoBehaviour
         if (death != null)
         {
             death.Die();
-            Destroy(gameObject);
+           
+        }
+    }
+    private Collider2D projectileCollider;
+
+    public void IgnorePlayer(GameObject player)
+    {
+        projectileCollider = GetComponent<Collider2D>();
+
+        Collider2D[] playerColliders =
+            player.GetComponentsInChildren<Collider2D>();
+
+        foreach (Collider2D playerCollider in playerColliders)
+        {
+            if (projectileCollider != null)
+            {
+                Physics2D.IgnoreCollision(
+                    projectileCollider,
+                    playerCollider
+                );
+            }
         }
     }
 }

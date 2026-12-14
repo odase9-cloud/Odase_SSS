@@ -109,7 +109,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 952f0e1a44788264b9bb8d74676b26ab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyPawn
-  moveSpeed: 1
+  moveSpeed: 0.5
 --- !u!61 &7001902423842439605
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -154,7 +154,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.72, y: 0.59}
+  m_Size: {x: 0.8, y: 0.6}
   m_EdgeRadius: 0
 --- !u!114 &9039962054082746670
 MonoBehaviour:

@@ -43,6 +43,8 @@ public class Poltergeist : Weapon
                     spawnPoint.position,
                     spawnPoint.rotation
                 );
+
+                TeaPrefab.GetComponent<Tea>()?.IgnorePlayer(transform.root.gameObject);
             }
         }
 

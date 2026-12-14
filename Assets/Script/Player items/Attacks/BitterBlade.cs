@@ -16,6 +16,8 @@ public class BitterBlade : Weapon
         }
     }
 
+
+
     IEnumerator ShootWithDelay()
     {
         canShoot = false;
@@ -25,16 +27,29 @@ public class BitterBlade : Weapon
             audioSource.Play();
         }
 
-        Instantiate(
+        // Spawn the blade at the spawn point.
+        GameObject blade = Instantiate(
             BladePrefab,
             bladeSpawnPoint.position,
             bladeSpawnPoint.rotation
         );
 
+        blade.GetComponent<Sword_BB>()?.IgnorePlayer(transform.root.gameObject);
+
+        // Check which direction the player is facing.
+        bool facingLeft = transform.root.localScale.x < 0;
+
+        // Mirror the blade horizontally when the player faces left.
+        Vector3 bladeScale = blade.transform.localScale;
+        bladeScale.x = Mathf.Abs(bladeScale.x) * (facingLeft ? -1 : 1);
+        blade.transform.localScale = bladeScale;
+
         yield return new WaitForSeconds(attackDelay);
 
         canShoot = true;
     }
+
+
 
     // Start is called once before the first execution of Update
     void Start()
