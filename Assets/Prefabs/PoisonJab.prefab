@@ -106,7 +106,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Sword_PJ
   lifetime: 0.5
-  damageAmount: 2
+  damageAmount: 1
 --- !u!61 &1986289663015124632
 BoxCollider2D:
   m_ObjectHideFlags: 0

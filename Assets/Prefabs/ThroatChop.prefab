@@ -136,7 +136,7 @@ MonoBehaviour:
   lifetime: 1
   forceAmount: 5
   rb: {fileID: 860135681958039598}
-  damageAmount: 2
+  damageAmount: 1
   direction: 1
 --- !u!61 &2138564143632726020
 BoxCollider2D:

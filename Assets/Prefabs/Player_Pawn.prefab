@@ -334,7 +334,7 @@ MonoBehaviour:
   BladePrefab: {fileID: 5345553119990381410, guid: 44096a6722df4974d9294a5ff0fb8462, type: 3}
   bladeSpawnPoint: {fileID: 8444566962413443816}
   audioSource: {fileID: 0}
-  attackDelay: 0.5
+  attackDelay: 1
 --- !u!114 &1356782551900210140
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -368,7 +368,7 @@ MonoBehaviour:
   - {fileID: 2008267511129432387}
   - {fileID: 6192809506633252203}
   audioSource: {fileID: 0}
-  attackDelay: 0.5
+  attackDelay: 1
 --- !u!114 &-4869581450934910872
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -396,7 +396,7 @@ MonoBehaviour:
   BladePrefab: {fileID: 4147019575960152261, guid: 29a6aa909ee5d7f49b4468e52cd09269, type: 3}
   bladeSpawnPoint: {fileID: 3115357615918602483}
   audioSource: {fileID: 0}
-  attackDelay: 0.5
+  attackDelay: 1
 --- !u!114 &8971721968364942010
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -424,7 +424,7 @@ MonoBehaviour:
   BladePrefab: {fileID: 979091730819527722, guid: f9a7b452af30c1b47a8925935e24ec83, type: 3}
   bladeSpawnPoint: {fileID: 7681627314435556076}
   audioSource: {fileID: 0}
-  attackDelay: 0.5
+  attackDelay: 1
 --- !u!114 &-6634312611312517862
 MonoBehaviour:
   m_ObjectHideFlags: 0

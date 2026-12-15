@@ -180,8 +180,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 70f10ecc055a80940ae8f387abff62db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  currentHealth: 4
-  maxHealth: 4
+  currentHealth: 2
+  maxHealth: 2
   healthImage: {fileID: 0}
 --- !u!114 &-7261010782460788988
 MonoBehaviour:

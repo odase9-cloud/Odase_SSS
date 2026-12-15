@@ -121,8 +121,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 70f10ecc055a80940ae8f387abff62db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  currentHealth: 8
-  maxHealth: 8
+  currentHealth: 4
+  maxHealth: 4
   healthImage: {fileID: 0}
 --- !u!61 &-2922727702971761769
 BoxCollider2D:
