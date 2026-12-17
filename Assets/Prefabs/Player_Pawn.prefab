@@ -334,7 +334,9 @@ MonoBehaviour:
   BladePrefab: {fileID: 5345553119990381410, guid: 44096a6722df4974d9294a5ff0fb8462, type: 3}
   bladeSpawnPoint: {fileID: 8444566962413443816}
   audioSource: {fileID: 0}
-  attackDelay: 1
+  attackDelay: 1.35
+  damageIncreaseInterval: 60
+  damageIncreaseAmount: 10
 --- !u!114 &1356782551900210140
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -367,8 +369,7 @@ MonoBehaviour:
   - {fileID: 6989740285959650967}
   - {fileID: 2008267511129432387}
   - {fileID: 6192809506633252203}
-  audioSource: {fileID: 0}
-  attackDelay: 1
+  attackDelay: 3
 --- !u!114 &-4869581450934910872
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -395,7 +396,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PoisonJab
   BladePrefab: {fileID: 4147019575960152261, guid: 29a6aa909ee5d7f49b4468e52cd09269, type: 3}
   bladeSpawnPoint: {fileID: 3115357615918602483}
-  audioSource: {fileID: 0}
   attackDelay: 1
 --- !u!114 &8971721968364942010
 MonoBehaviour:
@@ -423,7 +423,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ThroatChop
   BladePrefab: {fileID: 979091730819527722, guid: f9a7b452af30c1b47a8925935e24ec83, type: 3}
   bladeSpawnPoint: {fileID: 7681627314435556076}
-  audioSource: {fileID: 0}
   attackDelay: 1
 --- !u!114 &-6634312611312517862
 MonoBehaviour:
@@ -449,8 +448,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 70f10ecc055a80940ae8f387abff62db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  currentHealth: 100
-  maxHealth: 100
+  currentHealth: 120
+  maxHealth: 120
   healthImage: {fileID: 3610372127489911867}
 --- !u!50 &5644860232527587436
 Rigidbody2D:

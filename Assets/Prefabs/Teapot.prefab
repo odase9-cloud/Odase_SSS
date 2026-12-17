@@ -133,10 +133,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0005cb6fc96034c4fa5869040e52f511, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Tea
-  lifetime: 1
+  lifetime: 2.25
   forceAmount: 1
   rb: {fileID: -1090979043771418411}
-  damageAmount: 1
+  damageAmount: 10
 --- !u!61 &3950744459246908560
 BoxCollider2D:
   m_ObjectHideFlags: 0

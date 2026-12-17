@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class Sword_PJ : MonoBehaviour
@@ -17,15 +18,16 @@ public class Sword_PJ : MonoBehaviour
         if (health != null)
         {
             health.TakeDamage(damageAmount);
-            
+
             return;
         }
+
         Death death = collision.GetComponent<Death>();
 
         if (death != null)
         {
             death.Die();
-            
+
         }
     }
     private Collider2D projectileCollider;

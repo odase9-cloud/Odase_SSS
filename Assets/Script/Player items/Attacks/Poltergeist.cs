@@ -7,7 +7,6 @@ public class Poltergeist : Weapon
     public GameObject TeaPrefab;
     public Transform[] teaSpawnPoints;
 
-    public AudioSource audioSource;
     public float attackDelay;
 
     private bool canShoot = true;
@@ -23,11 +22,6 @@ public class Poltergeist : Weapon
     IEnumerator ShootWithDelay()
     {
         canShoot = false;
-
-        if (audioSource != null)
-        {
-            audioSource.Play();
-        }
 
         // Choose a random spawn point from the array
         if (teaSpawnPoints.Length > 0)
@@ -55,7 +49,7 @@ public class Poltergeist : Weapon
 
     void Start()
     {
-        audioSource = GetComponent<AudioSource>();
+     
     }
 
     void Update()

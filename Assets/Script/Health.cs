@@ -32,13 +32,6 @@ public class Health : MonoBehaviour
                 healthImage.fillAmount = currentHealth / maxHealth;
             }
         }
-        else
-        {
-            Debug.LogWarning(
-                gameObject.name + " has no health bar Image assigned!",
-                gameObject
-            );
-        }
     }
 
 

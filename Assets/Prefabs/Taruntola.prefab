@@ -155,7 +155,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 952f0e1a44788264b9bb8d74676b26ab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyPawn
-  moveSpeed: 0.5
+  moveSpeed: 0.35
 --- !u!114 &-5833275523851616897
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -209,4 +209,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c74affe707544e54c90ed0408f9884f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  damageAmount: 1
+  damageAmount: 2

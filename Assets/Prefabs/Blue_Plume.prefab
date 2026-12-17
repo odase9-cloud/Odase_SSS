@@ -155,7 +155,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 952f0e1a44788264b9bb8d74676b26ab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyPawn
-  moveSpeed: 0.5
+  moveSpeed: 0.35
 --- !u!114 &2033949362889790597
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -168,8 +168,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 70f10ecc055a80940ae8f387abff62db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  currentHealth: 4
-  maxHealth: 4
+  currentHealth: 2
+  maxHealth: 2
   healthImage: {fileID: 0}
 --- !u!114 &-5684210898948552920
 MonoBehaviour:
@@ -209,4 +209,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c74affe707544e54c90ed0408f9884f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  damageAmount: 1
+  damageAmount: 2

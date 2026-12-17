@@ -134,9 +134,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Chop
   lifetime: 1
-  forceAmount: 5
+  forceAmount: 1
   rb: {fileID: 860135681958039598}
-  damageAmount: 1
+  damageAmount: 6.5
   direction: 1
 --- !u!61 &2138564143632726020
 BoxCollider2D:
